@@ -1,0 +1,64 @@
+@import "carbon-components-svelte/css/all.css";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: var(--cds-text-primary);
+  background-color: var(--cds-ui-background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: var(--cds-link-primary);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--cds-link-primary-hover);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: block;
+  background: var(--cds-ui-background);
+}
+
+#app {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+/* collapsed sidenav ≈ 3rem */
+.bx--side-nav ~ .bx--content {
+  margin-left: 3rem !important;
+  width: calc(100% - 3rem) !important;
+  max-width: calc(100% - 3rem) !important;
+  min-width: 0 !important;
+}
+
+/* expanded sidenav ≈ 16rem */
+.bx--side-nav.bx--side-nav--expanded ~ .bx--content {
+  margin-left: 16rem !important;
+  width: calc(100% - 16rem) !important;
+  max-width: calc(100% - 16rem) !important;
+  min-width: 0 !important;
+}
+
+/* centre all button text */
+:global(.bx--btn) {
+  display: inline-flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+}

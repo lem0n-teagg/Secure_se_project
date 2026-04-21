@@ -1,0 +1,251 @@
+{
+  "auth": {
+    "loginLabel": "Login",
+    "signupLabel": "Sign Up",
+    "usernameLabel": "Username",
+    "emailLabel": "Email",
+    "fullName": "Full Name",
+    "passwordLabel": "Password",
+    "usernamePlaceholder": "Enter your username",
+    "emailPlaceholder": "Enter your email",
+    "passwordPlaceholder": "Enter your password",
+    "password_requirements": "Password must be at least 12 characters long and include at least one digit, one lowercase letter, one uppercase letter, and one special character.",
+    "invalid_password": "Invalid password. Please ensure it meets the requirements."
+  },
+  "errors": {
+    "genericTitle": "Error",
+    "genericMessage": "An unexpected error occurred. Please try again later.",
+    "infoConfirmationRequired": "You must confirm that the information is correct.",
+    "password": {
+      "tooShort": "Password must be at least 12 characters long.",
+      "missingDigit": "Password must contain at least one digit.",
+      "missingLowercase": "Password must contain at least one lowercase letter.",
+      "missingUppercase": "Password must contain at least one uppercase letter.",
+      "missingSpecial": "Password must contain at least one special character."
+    },
+    "network": {
+      "plainError": "Network error. Please try again later."
+    },
+    "account": {
+      "notLoggedInTitle": "Not logged in",
+      "notLoggedInMessage": "You must be logged in to access this feature.",
+      "wrongRoleTitle": "Wrong Role",
+      "wrongRoleMessage": "You do not have the required role to access this feature. Have you filled your profile?"
+    }
+  },
+  "settings": {
+    "useSystemTheme": "Use system theme",
+    "darkMode": "Dark mode"
+  },
+  "names": {
+    "companyName": "HomeFix",
+    "commercialName": "Home Services",
+    "traderRoleName": "Trader",
+    "customerRoleName": "Customer",
+    "bothRoleName": "Trader & Customer"
+  },
+  "buttons": {
+    "logout": "Logout",
+    "settings": "Settings",
+    "profile": "Profile",
+    "menu": "Menu"
+  },
+  "header": {
+    "language": "Language",
+    "help": "Help",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "nav": {
+    "appointments": "Appointments",
+    "jobs": "Jobs",
+    "reportCovid": "Report COVID",
+    "account": "My Account",
+    "about": "About",
+    "welcome": "Welcome"
+  },
+  "about": {
+    "title": "About",
+    "closeAria": "Close about page",
+    "headingMain": "About This App",
+    "section1": {
+      "heading": "Background on Similar Home Service and COVID Tracing Apps",
+      "body": "COVIDSafe was a digital app released by the Australian government on 26 April 2020. Initially introduced with the purpose of automatically tracking encounters between users, this app eventually evolved by allowing a state or territory's health authority to alert the user if they have come within 1.5 meters of a COVID-positive person. In order to implement this, the app used the BlueTrace and Herald protocol developed by the Singaporean Government and VMWare, respectively, passively collecting an anonymised registry of nearby contacts. As of 16 August 2022, the COVIDSafe app has been decommissioned, with its app data, as per the Minister of Health, having been deleted from the National COVIDSafe Data Store."
+    },
+    "section2": {
+      "heading": "Potential Issues of Contact Tracing/ Home Service Apps in Other Countries",
+      "body": "One example of a foreign contact-tracing app with potential issues would be that of COVID-KAYA, a Philippine COVID contact tracing app. In an article by Lin et al., the research team found that the COVID-KAYA app contained a vulnerability in its authentication logic, allowing access to normally-restricted API endpoints. It was also discovered that one anonymous user had also attempted a SQL injection attack, showing language configured to a string resembling such. The lack of a robust security system allowed the leakage of the information of over 30,000 healthcare providers who have signed up to use the app, potentially revealing sensitive patient data."
+    },
+    "section3": {
+      "heading": "About the App",
+      "body": "This app, considering the information above, is meant to have a design and implementation that is privacy-by-design, meaning that the user's privacy should be prioritised while ensuring functionality and essential performance of a Home Service app. This includes, but is not limited to: secure logins, data storage on patient data, as well as COVID-Positive diagnosis tracking of said patients."
+    }
+  },
+  "appointments": {
+    "pageTitle": "Appointments",
+    "bookTitle": "Book an Appointment",
+    "listTitle": "Your Appointments",
+    "emptyList": "No appointments yet.",
+    "labels": {
+      "service": "Service",
+      "price": "Price",
+      "date": "Date",
+      "time": "Time",
+      "address": "Address",
+      "description": "Description"
+    },
+    "placeholders": {
+      "serviceName": "Service name (max {limit} characters)",
+      "price": "Price",
+      "address": "Address (max {limit} characters)",
+      "description": "Description (max {limit} characters)"
+    },
+    "hints": {
+      "charCount": "{count}/{limit} characters",
+      "bookUpToDays": "You can book up to {days} days in advance."
+    },
+    "buttons": {
+      "book": "Book",
+      "clear": "Clear",
+      "cancelAppointment": "Cancel Appointment"
+    },
+    "errors": {
+      "allFieldsRequired": "All fields are required.",
+      "serviceTooLong": "Service name cannot exceed {limit} characters.",
+      "descriptionTooLong": "Description cannot exceed {limit} characters.",
+      "addressTooLong": "Address cannot exceed {limit} characters.",
+      "invalidTimeHour": "Invalid hour selected.",
+      "invalidTimeMinute": "Invalid minute selected.",
+      "invalidPrice": "Invalid price.",
+      "pastDate": "You cannot select a date in the past.",
+      "tooFarDate": "Date cannot be more than {days} days from today.",
+      "loadAppointmentsTitle": "Failed to load appointments.",
+      "unexpectedTitle": "Unexpected error.",
+      "genericSubtitle": "Something went wrong.",
+      "notLoggedInView": "You must be logged in to view your appointments.",
+      "notLoggedInBook": "You must be logged in to book an appointment.",
+      "bookFailedTitle": "Failed to book appointment.",
+      "cancelFailedTitle": "Failed to cancel appointment.",
+      "cancelFailedSubtitle": "Unable to update appointment status."
+    },
+    "status": {
+      "published": "Pending",
+      "accepted": "Accepted",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "moreInfo": "More info",
+    "toasts": {
+      "bookedTitle": "Appointment booked!",
+      "bookedSubtitle": "Your appointment has been successfully created.",
+      "cancelledTitle": "Appointment cancelled."
+    },
+    "modals": {
+      "descriptionDialogLabel": "Appointment description dialog",
+      "descriptionTitle": "Appointment Description",
+      "closeDescription": "Close description dialog",
+      "noDescription": "No description was provided.",
+      "cancelDialogLabel": "Cancel appointment dialog",
+      "cancelTitle": "Cancel Appointment",
+      "cancelBody": "Are you sure you want to cancel this appointment?",
+      "cancelYes": "Yes, cancel it",
+      "cancelNo": "No, go back"
+    }
+  },
+  "covid": {
+    "reportSubmittedTitle": "Report Submitted",
+    "reportSubmittedMessage": "Your COVID-19 report has been successfully submitted.",
+    "cannotSubmitTitle": "Could not submit report",
+    "formTitle": "COVID Diagnosis Tracking Report",
+    "diagnosisDateLabel": "Date of Diagnosis",
+    "diagnosisTimeLabel": "Time of Diagnosis",
+    "testMethodLabel": "Testing Method",
+    "PCRlabel": "PCR",
+    "rapidAntigenLabel": "Rapid Antigen",
+    "otherLabel": "Other",
+    "last48QLabel": "Where were you in the last 48 hours?",
+    "confirmationLabel": "I confirm that the information provided is accurate and truthful."
+  },
+  "jobs": {
+    "pageTitle": "Jobs",
+    "availableTitle": "Available Jobs",
+    "currentTitle": "Current Jobs",
+    "filters": {
+      "soonest": "Soonest",
+      "highest": "Highest Pay"
+    },
+    "labels": {
+      "date": "Date",
+      "time": "Time",
+      "address": "Address"
+    },
+    "buttons": {
+      "accept": "Accept",
+      "complete": "Complete Job"
+    },
+    "emptyAvailable": "No available jobs right now.",
+    "emptyCurrent": "No current jobs yet.",
+    "toasts": {
+      "acceptedTitle": "Accepted",
+      "acceptedSubtitle": "Job added to current jobs.",
+      "declinedTitle": "Declined",
+      "declinedSubtitle": "Job removed from available list.",
+      "startedTitle": "Started",
+      "startedSubtitle": "Job marked as started.",
+      "completedTitle": "Completed",
+      "completedSubtitle": "Job marked as completed."
+    },
+    "errors": {
+      "mustBeLoggedInTrader": "You must be logged in as a trader to view jobs.",
+      "mustBeLoggedInAccept": "You must be logged in to accept a job.",
+      "mustBeLoggedInComplete": "You must be logged in to complete a job.",
+      "noLongerAvailable": "This job is no longer available.",
+      "cannotMarkCompleted": "Unable to mark this job as completed.",
+      "loadUnknown": "Unknown error while loading jobs. Please try again.",
+      "acceptUnknown": "Unable to accept job. Please try again.",
+      "completeUnknown": "Unable to complete job. Please try again."
+    }
+  },
+  "profile": {
+    "pageTitle": "My Profile",
+    "sections": {
+      "accountDetails": "Account details"
+    },
+    "labels": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "homeAddress": "Home Address",
+      "preferredLanguage": "Preferred Language",
+      "timeZone": "Time Zone",
+      "roles": "Roles"
+    },
+    "placeholders": {
+      "phone": "+61 4xx xxx xxx",
+      "homeAddress": "Number, Suburb, State, Postcode"
+    },
+    "roles": {
+      "customer": "Customer",
+      "trader": "Trader"
+    },
+    "summary": {
+      "rolesUnassigned": "Unassigned"
+    },
+    "buttons": {
+      "reset": "Reset",
+      "save": "Save Changes",
+      "saving": "Saving..."
+    },
+    "notifications": {
+      "successTitle": "Profile updated",
+      "successSubtitle": "Your changes have been saved.",
+      "errorTitle": "Something went wrong"
+    },
+    "errors": {
+      "notLoggedIn": "You must be logged in to update your profile.",
+      "saveFailed": "We couldn't save your changes. Please try again."
+    }
+  }
+}

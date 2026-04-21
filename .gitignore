@@ -1,0 +1,23 @@
+# -- MACOSX --
+.DS_Store
+
+# -- frontend --
+frontend/node_modules/
+frontend/dist/
+
+# -- backend --
+backend/*.exe
+backend/*.out
+backend/*.test
+backend/bin/
+backend/coverage/
+
+# -- env --
+.env
+.env.*
+!.env.example
+
+# -- editor --
+.vscode/
+.idea/
+Thumbs.db

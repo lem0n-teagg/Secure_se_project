@@ -1,0 +1,180 @@
+{
+  "auth": {
+    "loginLabel": "登录",
+    "signupLabel": "注册",
+    "usernameLabel": "用户名",
+    "emailLabel": "邮箱",
+    "fullName": "姓名",
+    "passwordLabel": "密码",
+    "usernamePlaceholder": "请输入用户名",
+    "emailPlaceholder": "请输入邮箱",
+    "passwordPlaceholder": "请输入密码",
+    "password_requirements": "密码长度至少为 12 个字符，且至少包含一个数字、一个小写字母、一个大写字母和一个特殊字符。",
+    "invalid_password": "密码不符合要求，请确保其满足以上规则。"
+  },
+  "errors": {
+    "genericTitle": "错误",
+    "genericMessage": "发生了意外错误，请稍后再试。",
+    "infoConfirmationRequired": "您必须确认这些信息是正确的。",
+    "password": {
+      "tooShort": "密码长度至少为 12 个字符。",
+      "missingDigit": "密码中至少需要包含一个数字。",
+      "missingLowercase": "密码中至少需要包含一个小写字母。",
+      "missingUppercase": "密码中至少需要包含一个大写字母。",
+      "missingSpecial": "密码中至少需要包含一个特殊字符。"
+    },
+    "network": {
+      "plainError": "网络错误，请稍后重试。"
+    },
+    "account": {
+      "notLoggedInTitle": "未登录",
+      "notLoggedInMessage": "您必须先登录才能使用此功能。",
+      "wrongRoleTitle": "角色不匹配",
+      "wrongRoleMessage": "您当前的角色不具备访问此功能的权限。您是否已经完善了个人资料？"
+    }
+  },
+  "settings": {
+    "useSystemTheme": "跟随系统主题",
+    "darkMode": "深色模式"
+  },
+  "names": {
+    "companyName": "HomeFix",
+    "commercialName": "家居服务",
+    "traderRoleName": "服务人员",
+    "customerRoleName": "客户",
+    "bothRoleName": "服务人员与客户"
+  },
+  "buttons": {
+    "logout": "退出登录",
+    "settings": "设置",
+    "profile": "个人资料",
+    "menu": "菜单"
+  },
+  "header": {
+    "language": "语言",
+    "help": "帮助",
+    "settings": "设置",
+    "profile": "个人资料",
+    "logout": "退出登录"
+  },
+  "nav": {
+    "appointments": "预约",
+    "jobs": "委托",
+    "reportCovid": "上报新冠",
+    "account": "我的账户",
+    "about": "关于",
+    "welcome": "欢迎"
+  },
+  "about": {
+    "title": "关于",
+    "closeAria": "关闭“关于”页面",
+    "headingMain": "关于本应用",
+    "section1": {
+      "heading": "类似家居服务与新冠追踪应用的背景",
+      "body": "COVIDSafe 是澳大利亚政府于 2020 年 4 月 26 日发布的一款数字应用。该应用最初的目的在于自动追踪用户之间的接触情况，后来逐步发展为，当用户在 1.5 米范围内接触到新冠阳性人士时，由所属州或领地的卫生部门向其发出提醒。为实现这一点，应用使用了由新加坡政府和 VMWare 分别开发的 BlueTrace 与 Herald 协议，被动地收集附近接触者的匿名记录。自 2022 年 8 月 16 日起，COVIDSafe 应用已被退役，根据卫生部长的说明，其应用数据已从国家 COVIDSafe 数据存储中删除。"
+    },
+    "section2": {
+      "heading": "其他国家接触者追踪 / 家居服务应用的潜在问题",
+      "body": "一个具有潜在问题的境外接触者追踪应用示例是菲律宾的新冠接触者追踪应用 COVID-KAYA。根据 Lin 等人的一篇文章，研究团队发现 COVID-KAYA 应用在认证逻辑中存在漏洞，使攻击者能够访问通常受限的 API 端点。研究还发现有匿名用户尝试进行 SQL 注入攻击，其使用的语言字符串与此类攻击类似。由于缺乏健全的安全体系，超过 30,000 名注册使用该应用的医护人员信息被泄露，进而可能暴露敏感的患者数据。"
+    },
+    "section3": {
+      "heading": "关于本应用",
+      "body": "本应用在上述信息的基础上，旨在采用“隐私保护优先设计”（privacy-by-design）的理念进行设计与实现，也就是说，在确保家居服务应用必要功能与性能的同时，将用户隐私放在首位。这包括但不限于：安全登录、患者数据的安全存储，以及对新冠阳性诊断患者的追踪。"
+    }
+  },
+  "appointments": {
+    "pageTitle": "预约",
+    "bookTitle": "预约服务",
+    "listTitle": "您的预约",
+    "emptyList": "目前还没有预约。",
+
+    "labels": {
+      "service": "服务",
+      "price": "价格",
+      "date": "日期",
+      "time": "时间",
+      "address": "地址",
+      "description": "描述"
+    },
+
+    "placeholders": {
+      "serviceName": "服务名称（最多 {limit} 个字符）",
+      "price": "价格",
+      "address": "地址（最多 {limit} 个字符）",
+      "description": "描述（最多 {limit} 个字符）"
+    },
+
+    "hints": {
+      "charCount": "{count}/{limit} 个字符",
+      "bookUpToDays": "您可以提前最多 {days} 天进行预约。"
+    },
+
+    "buttons": {
+      "book": "预约",
+      "clear": "清空",
+      "cancelAppointment": "取消预约"
+    },
+
+    "errors": {
+      "allFieldsRequired": "所有字段均为必填项。",
+      "serviceTooLong": "服务名称不能超过 {limit} 个字符。",
+      "descriptionTooLong": "描述不能超过 {limit} 个字符。",
+      "addressTooLong": "地址不能超过 {limit} 个字符。",
+      "invalidTimeHour": "选择的小时无效。",
+      "invalidTimeMinute": "选择的分钟无效。",
+      "invalidPrice": "价格无效。",
+      "pastDate": "不能选择过去的日期。",
+      "tooFarDate": "日期不能超过距今天 {days} 天。",
+      "loadAppointmentsTitle": "加载预约失败。",
+      "unexpectedTitle": "发生意外错误。",
+      "genericSubtitle": "出现了一些问题。",
+      "notLoggedInView": "您必须先登录才能查看预约。",
+      "notLoggedInBook": "您必须先登录才能进行预约。",
+      "bookFailedTitle": "预约失败。",
+      "cancelFailedTitle": "取消预约失败。",
+      "cancelFailedSubtitle": "无法更新预约状态。"
+    },
+
+    "status": {
+      "published": "待确认",
+      "accepted": "已接受",
+      "completed": "已完成",
+      "cancelled": "已取消"
+    },
+
+    "moreInfo": "更多信息",
+
+    "toasts": {
+      "bookedTitle": "预约已创建！",
+      "bookedSubtitle": "您的预约已成功创建。",
+      "cancelledTitle": "预约已取消。"
+    },
+
+    "modals": {
+      "descriptionDialogLabel": "预约描述对话框",
+      "descriptionTitle": "预约描述",
+      "closeDescription": "关闭描述对话框",
+      "noDescription": "未提供描述。",
+
+      "cancelDialogLabel": "取消预约对话框",
+      "cancelTitle": "取消预约",
+      "cancelBody": "确定要取消此预约吗？",
+      "cancelYes": "是的，取消",
+      "cancelNo": "不，返回"
+    }
+  },
+  "covid": {
+    "reportSubmittedTitle": "报告已提交",
+    "reportSubmittedMessage": "您的新冠报告已成功提交。",
+    "cannotSubmitTitle": "无法提交报告",
+    "formTitle": "新冠诊断追踪报告",
+    "diagnosisDateLabel": "诊断日期",
+    "diagnosisTimeLabel": "诊断时间",
+    "testMethodLabel": "检测方式",
+    "PCRlabel": "PCR",
+    "rapidAntigenLabel": "快速抗原",
+    "otherLabel": "其他",
+    "last48QLabel": "过去 48 小时您曾经在哪里？",
+    "confirmationLabel": "我确认所提供的信息准确、真实。"
+  }
+}
